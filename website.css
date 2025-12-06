@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    background: rgb(230, 226, 226);
+}
+
+header{
+    width: 100%;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: whitesmoke;
+    top: 0;
+    left:0;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    z-index: 1000;
+}
+
+.logo{
+    font-size: 25px;
+    font-weight: bold;
+    color: gray;
+}
+
+nav a{
+    margin: 0 15px;
+    color: #333;
+    font-size: 15px;
+}
+
+.signupbutton{
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    background-color: #954599;
+    color: white;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hme {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 8%;
+}
+.leftside {
+  max-width: 600px;
+}
+.leftside h1 {
+  font-size: 48px;
+  margin: 10px 0;
+}
+
+.leftside h2 {
+  color: #500540;
+  font-size: 26px;
+}
+
+.leftside p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+.leftside button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #954599;
+  color: white;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.rigthside {
+  position: relative;
+}
+.rightside img {
+  width: 300px;
+  border-radius: 20px;
+  z-index: 2;
+}
+.text {
+  position: absolute;
+  right: -80px;
+  top: 50%;
+  transform: translateY(-50%) rotate(90deg);
+  font-size: 50px;
+  color: rgba(89, 48, 96, 0.1);
+  font-weight: 900;
+  z-index: 3;
+}
+
+.about {
+    width: 100%;
+    height: 70vh;
+    background: url("about.png") no-repeat center center/cover;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.aboutus{
+    background: white;
+    padding: 40px 60px;
+    border-radius: 5px;
+    text-align: center;
+    width: 60%;
+    margin-left: 40px;
+    opacity: 0.7;
+}
+
+.below{
+    text-align: center;
+    margin-bottom: 20px;
+    background: #efc0df;
+    padding: 30px 30px;
+}
+
+.product{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.products{
+    text-align: center;
+    background: whitesmoke;
+    border: 2px solid rgb(58, 16, 52);
+    padding: 10px 15px;
+    width: 300px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+}
+.products h3{
+    margin-top: 2px;
+    text-align: center;
+}
+.products ul{
+    list-style-type: disc;
+    padding-left: 20px;
+}
+
+.products li {
+  text-align: left;
+  line-height: 1.6;
+}
+
+.why{
+    text-align: center;
+    margin-bottom: 30px;
+    background-color: #ebdbed;
+    padding: 30px 30px;
+}
+
+.shop{
+    text-align: center;
+    background: whitesmoke;
+    border: 2px solid rgb(58, 16, 52);
+    padding: 5px 10px 5px 5px;
+    width: 200px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    border-radius: 15px;
+    font-size: 12px;
+}
+
+.with{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 30px;
+    text-align: center;
+    opacity: 0.8;
+}
+
+footer {
+    width: 100%;
+    padding: 6px;
+    background: rgb(174, 168, 168);
+    left:0;
+    top: 0;
+}
+
+.image{
+    flex-direction: column;
+    padding: 10px;
+    gap: 15px;
+}
+
+.image img{
+    width: 30%;
+    height: auto;
+    border-radius: 8px;
+    margin: 50px;
+    margin-left: 100px;
+}
+
+.prod{
+    text-align: center;
+    margin: 10px;
+}
+
+.photo p{
+    font-size: 14px;
+    font-family:"Lucida Handwriting", cursive;
+    font-style: italic;
+}
+
+.contact {
+    margin-top: 30px;
+    justify-content: center;
+    text-align: center;
+}
+
+.contactbox{
+    width: 400px;
+    background: white;
+    padding: 20px;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+label{
+    align-self: flex-start;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 5px;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+textarea{
+    height: 120px;
+    resize: none;
+}
+
+p{
+    text-align: center;
+}
